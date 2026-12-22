@@ -1,0 +1,10 @@
+{
+  "name": "Gamyam Smart Journey Finder",
+  "description": "Direct-bus-first journey planner and multi-route timetable tracker for Telangana public bus corridors (unofficial community prototype).",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
